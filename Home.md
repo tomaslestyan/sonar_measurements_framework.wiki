@@ -13,13 +13,17 @@ Pri analyze sa pouziju 4 tabulky:
 * Recent Measures - ulozi merania pre komponenty. Zaznamy s tejto tabulky sa viazu k poslednemu merani. Nove meranie tabulku vyprazdni a udaje presunie do tabulky Measures
 * Measures - zaznamy vsetkych merani  
 
-API pristup ku komponentam je ComponentFactory.getComponents(). Tato metoda vrati vsetky komponenty a merania, ktore sa k danej komponente viazu.
+### API a 
+Udaje z databazy su ulozene v triedach implementujucich rozhranie IComponent. Kazda komponenta si vytiahne z databazy merania, ktore sa k nej viazu.
+
+Pristup ku komponentam je cez metodu ComponentFactory.getComponents().
 
 ### Co este nefunguje
 
 * Tabulka Components este nie je prepojena s komponentami SQ, senzor Java pluginu to neumoznuje, zistujem moznosti ako to obijst
 * ComponentFactory.getComponents() vracia vsetky komponenty (nie je to ale problem, vzdy sa totiz tykaju posledneho merania)
 * podpora ostatnych jazykov (zatial len java)
+* API nie je dostupne v inych pluginoch (nenasiel som tu moznost o ktorej Klara hovorila)
 
 
 
