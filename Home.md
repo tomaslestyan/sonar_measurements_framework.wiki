@@ -13,7 +13,7 @@ Pri analyze sa pouziju 4 tabulky:
 * Recent Measures - ulozi merania pre komponenty. Zaznamy s tejto tabulky sa viazu k poslednemu merani. Nove meranie tabulku vyprazdni a udaje presunie do tabulky Measures
 * Measures - zaznamy vsetkych merani  
 
-### API a 
+### API
 Udaje z databazy su ulozene v triedach implementujucich rozhranie IComponent. Kazda komponenta si vytiahne z databazy merania, ktore sa k nej viazu.
 
 Pristup ku komponentam je cez metodu ComponentFactory.getComponents().
